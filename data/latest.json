@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T22:48:13+09:00",
+  "updated_at": "2026-12-16T04:23:05+09:00",
   "races": [
     {
       "venue": "busan",
@@ -99662,7 +99662,7 @@
     "history_v7": {
       "status": "ready",
       "through": "20261213",
-      "added_races": 17
+      "added_races": 0
     },
     "note": "Official race cards and settled results; no live odds collection.",
     "browse_from": "20261130"
